@@ -1,0 +1,32 @@
+img {
+  width: 120px;   
+  height: auto;
+}
+
+h1 {
+    font-size: 26px
+}
+
+h2 {
+    font-size: 22px;
+}
+
+h3 {
+  font-size: 20px;                  
+  color: #2563eb;                                              
+}
+.header {
+background-color: bisque;
+}
+.aside {
+background-color: lemonchiffon;
+}
+main {
+background-color: beige;
+}
+p {
+    font-size: 16px;
+}
+.descrição {
+    font-size: 20;
+}
